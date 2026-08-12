@@ -230,10 +230,12 @@ img {
     margin: 0 0 clamp(1.25rem, 3vw, 2rem);
 }
 
+/* The portrait column scales down rather than wrapping, so the photo stays
+   beside the bio on narrow laptop windows and at high browser zoom. */
 .hero__body {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 20rem);
-    gap: clamp(1.5rem, 4vw, 3.5rem);
+    grid-template-columns: minmax(0, 1fr) minmax(0, clamp(9rem, 24vw, 20rem));
+    gap: clamp(1.25rem, 4vw, 3.5rem);
     align-items: start;
 }
 
@@ -806,16 +808,6 @@ img {
 }
 
 @media (max-width: 860px) {
-    .hero__body {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
-    .hero__portrait {
-        order: -1;
-        width: min(100%, 16rem);
-        margin-bottom: .5rem;
-    }
-
     .role__list {
         columns: 1;
     }
@@ -849,6 +841,16 @@ img {
     .card-grid,
     .card-grid--two {
         --cols: 1;
+    }
+
+    .hero__body {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .hero__portrait {
+        order: -1;
+        width: min(100%, 15rem);
+        margin-bottom: .5rem;
     }
 
     .site-header__inner {

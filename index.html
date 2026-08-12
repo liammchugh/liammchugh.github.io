@@ -3,207 +3,291 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Liam McHugh — electrical and mechanical engineer working on human-machine interfaces, physical intelligence and information networks.">
     <title>Liam McHugh - Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <div class="container">
-        <aside class="top-menu">
-            <div class="menu-items">
-                <nav>
-                    <ul>
-                        <li><a href="#about">About</a></li>
-                        <!-- <li class="dropdown"> -->
-                        <li><a href="#leadership">Leadership Experience</a>
-                        <!-- <ul class="dropdown-content">
-                            <li><a href="projects/liquid-rocket.html">Liquid-Powered Rocket</a></li>
-                            <li><a href="projects/teaching-fluid-dynamics.html">Fluid Dynamics TA</a></li> -->
-                                <!-- Add more leadership projects here -->
-                            <!-- </ul> -->
-                        <!-- </li> -->
-                        <!-- <li class="dropdown"> -->
-                        <li><a href="#academia">Academic Research</a></li>
-                        <li><a href="#projects">Engineering Projects</a></li>
-                        <!-- <ul class="dropdown-content">
-                            <li><a href="projects/emg-headband.html">EMG Headband</a></li>
-                            <li><a href="projects/active-headphones.html">Active Headphones</a></li>
-                            <li><a href="projects/micro-suture.html">MicroSuture</a></li>
-                            <li><a href="projects/solar-satellite.html">Solar Satellite</a></li> -->
-                                <!-- Add more engineering projects here -->
-                            <!-- </ul> -->
-                        <!-- </li> -->
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </nav>
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a class="brand" href="#top">Liam McHugh</a>
+            <nav class="site-nav" aria-label="Sections">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#leadership">Leadership</a></li>
+                    <li><a href="#academia">Research</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page" id="top">
+        <section class="hero" id="about">
+            <p class="hero__eyebrow">Human-Machine Interfaces &middot; Physical Intelligence</p>
+            <h1 class="hero__title">Liam McHugh</h1>
+            <div class="hero__text">
+                <p class="hero__lede">I'm an MS in Electrical Engineering at Columbia, with focus in human-machine interfaces. I hold a BS in Mechanical Engineering from UC Berkeley, where I developed a strong foundation in engineering principles and project management.</p>
+                <p>I'm primarily interested in human-machine interaction, physical intelligence &amp; information networks. I'm also an avid cyclist, climber &amp; hiker. Feel free to reach out with advice, ideas, or just to get outside!</p>
             </div>
-        </aside>
 
-        <section class="content">
-            <h1>Liam McHugh</h1>
+            <div class="hero__actions">
+                <a class="button button--primary" href="#projects">View projects</a>
+                <a class="button" href="Portfolio_Pointer_Liam_McHugh.pdf">Portfolio PDF</a>
+                <a class="button" href="https://github.com/liammchugh">GitHub</a>
+                <a class="button" href="https://www.linkedin.com/in/liam-s-mchugh">LinkedIn</a>
+            </div>
 
-            <section id="about">
-                <!-- <h2>About Me</h2> -->
-                <p> I'm an MS in Electrical Engineering at Columbia, with focus in human-machine interfaces. I hold a BS in Mechanical Engineering from UC Berkeley, where I developed a strong foundation in engineering principles and project management.</p>
-                <p> I'm primarily interested in human-machine interaction, physical intelligence & information networks. I'm also an avid cyclist, climber & hiker. Feel free to reach out with advice, ideas, or just to get outside!</p>
-            </section>
+            <ul class="hero__facts">
+                <li><strong>Graduate</strong>MS Electrical Engineering, Columbia</li>
+                <li><strong>Undergraduate</strong>BS Mechanical Engineering, UC Berkeley</li>
+                <li><strong>Based in</strong>New York, NY</li>
+            </ul>
+        </section>
 
-            <section id="leadership">
+        <section class="section" id="leadership">
+            <div class="section__head">
                 <h2>Technical Leadership</h2>
-                <div class="research-card">
-                    <img src="images/liquid-rocket.jpg" alt="Liquid Rocket">
-                    <h3>Project Manager: Liquid-Powered Rocket</h3>
-                    <p>Led a 30+ member student team to develop launch control system and liquid-propulsion flight vehicle.</p>
-                    <a href="projects/STAR.html">Learn More</a>
-                </div>
-                
-                <div class="research-card">
-                    <div class="image-grid">
-                        <img src="images/teaching-fluids.jpg" alt="Teaching Fluid Dynamics">
-                        <img src="images/CVD.jpg" alt="CVD">
-                    </div>
-                    <h3>Teaching Assistant: Fluid Dynamics</h3>
-                    <p>Weekly recitations applying fluid dynamics principles to real-world applications.</p>
-                </div>
+                <span class="section__count">03</span>
+            </div>
 
-                <div class="project-card">
-                    <img src="images/lithog.jpg" alt="lithography">
-                    <div class="project-card-content">
-                        <h3>Teaching Assistant: Graduate Mechatronics</h3>
-                        <p>Lab setup & assistance for advanced mechatronics & microcomputer systems.</p>
+            <div class="card-grid card-grid--two">
+                <article class="card card--feature">
+                    <div class="card__media">
+                        <img src="images/liquid-rocket.jpg" alt="Liquid-powered rocket on the launch rail" decoding="async">
                     </div>
-                </div>
-            </section>
+                    <div class="card__body">
+                        <h3 class="card__title">Project Manager: Liquid-Powered Rocket</h3>
+                        <p class="card__meta">UC Berkeley Space Technologies &amp; Rocketry</p>
+                        <p>Led a 30+ member student team to develop launch control system and liquid-propulsion flight vehicle.</p>
+                        <a class="card__link" href="projects/STAR.html">Learn more</a>
+                    </div>
+                </article>
 
-            <section id="academia">
-                <h2>Academic Research </h2>
-                <div class="project-card">
-                    <img src="images/surgicalrobot.jpg" alt="Surgical Robot">
-                    <div class="project-card-content">
-                        <h3><a href="https://aidl-ipal.github.io/SurgicalKinematics/">AI & Deep Learning Lab, Columbia</a></h3>
-                        <p><strong>Surgical Robotics: Behavioral Kinematics Assessment</strong></p>
-                        <p>Jan 2025 - present</p>
-                        <p>Advisor: Prof. Zoran Kostic & Dr. Filippo Filicori, Northwell Health</p>
-                        <ul>
-                            <li>Kinematics-driven intelligence for tele-operated & autonomous surgical robotics behavioral anomaly detection.</li>
+                <article class="card">
+                    <div class="card__media card__media--pair card__media--figure">
+                        <img src="images/teaching-fluids.jpg" alt="Cardiac flow diagram used in a fluid dynamics recitation" loading="lazy" decoding="async">
+                        <img src="images/CVD.jpg" alt="Chemical vapor deposition reactor schematic" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">Teaching Assistant: Fluid Dynamics</h3>
+                        <p class="card__meta">UC Berkeley</p>
+                        <p>Weekly recitations applying fluid dynamics principles to real-world applications.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card__media">
+                        <img src="images/lithog.jpg" alt="Lithography machine internals" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">Teaching Assistant: Graduate Mechatronics</h3>
+                        <p class="card__meta">Columbia University</p>
+                        <p>Lab setup &amp; assistance for advanced mechatronics &amp; microcomputer systems.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="academia">
+            <div class="section__head">
+                <h2>Academic Research</h2>
+                <span class="section__count">03</span>
+            </div>
+
+            <div class="card-grid card-grid--two">
+                <article class="card card--feature">
+                    <div class="card__media">
+                        <img src="images/surgicalrobot.jpg" alt="Surgical robot manipulators in a training rig" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title"><a href="https://aidl-ipal.github.io/SurgicalKinematics/">AI &amp; Deep Learning Lab, Columbia</a></h3>
+                        <p class="card__meta">Jan 2025 &ndash; present</p>
+                        <p class="card__subtitle">Surgical Robotics: Behavioral Kinematics Assessment</p>
+                        <p>Advisor: Prof. Zoran Kostic &amp; Dr. Filippo Filicori, Northwell Health</p>
+                        <ul class="card__list">
+                            <li>Kinematics-driven intelligence for tele-operated &amp; autonomous surgical robotics behavioral anomaly detection.</li>
                             <li>Instructive foundation model: Pretraining on auto-annotated operations with finetuning on instructive semantics.</li>
-                            <li>Latency cost optimization for adaptive edge task offloading. Information & communication theory fundamentals.</li>
+                            <li>Latency cost optimization for adaptive edge task offloading. Information &amp; communication theory fundamentals.</li>
                         </ul>
                     </div>
-                </div>
+                </article>
 
-                <div class="project-card">
-                    <img src="images/Battery_Arb.png" alt="Columbia University">
-                    <div class="project-card-content">
-                        <h3><a href="https://github.com/liammchugh/ENERGY-technologies">Distributed Energy Resource Management</a></h3>
-                        <p><a href="https://gspp.berkeley.edu/">Goldman School of Public Policy / General Motors</a> Vehicle-to-Grid battery arbitrage strategies using sota ML techniques.
-                            Guided deployment policies for commercial & utility EV sectors.</p>
+                <article class="card">
+                    <div class="card__media card__media--figure">
+                        <img src="images/Battery_Arb.png" alt="Battery state of energy plotted against locational marginal price" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title"><a href="https://github.com/liammchugh/ENERGY-technologies">Distributed Energy Resource Management</a></h3>
+                        <p class="card__meta">Goldman School of Public Policy / General Motors</p>
+                        <p>Vehicle-to-grid battery arbitrage strategies using sota ML techniques. Guided deployment policies for commercial &amp; utility EV sectors.</p>
                         <p><a href="https://github.com/liammchugh/Energy-PortfolioManagement">Renewable Energy Resources</a> robust portfolio management for large independent consumer load sites.</p>
                     </div>
-                </div>
+                </article>
 
-                <div class="project-card"> 
-                    <img src="images/LTL-overview.jpg" alt="Berkeley Laser Thermal Lab">
-                    <div class="project-card-content">
-                        <h3><a href="https://ltl.berkeley.edu/current.html">Berkeley Laser Thermal Lab</a></h3>
-                        <p>Model Diagnostics of Phase Explosion in Femtosecond Laser Ablation</p>
-                        <p>Ablation event energy transport model & supercontinuum generation methods for pump-probe scattering spectroscopy. 
-                            Ejecta morphology control w/applications in micromachining, energy catalysis and nanoscale medical treatments.</p>
+                <article class="card">
+                    <div class="card__media card__media--figure">
+                        <img src="images/LTL-overview.jpg" alt="Laser Thermal Lab research overview figure" loading="lazy" decoding="async">
                     </div>
-                </div>
-            </section>
-
-            <section id="projects">
-                <h2>Engineering Projects</h2>
-                <div class="project-card">
-                    <img src="images/MUSE_service.png" alt="High-Level Service">
-                    <div class="project-card-content">
-                        <h3>MUSE: User-Sensitive musical Expression</h3>
-                        <p>Independent Research, Lead Developer — New York, NY</p>
-                        <p><strong>Activity-Sensitive Generative Music:</strong> Fusing physical activity data with local generative audio models for controllable, realtime activity-music generation.</p>
-                        <a href="projects/MUSE.html">Learn More</a>
+                    <div class="card__body">
+                        <h3 class="card__title"><a href="https://ltl.berkeley.edu/current.html">Berkeley Laser Thermal Lab</a></h3>
+                        <p class="card__subtitle">Model Diagnostics of Phase Explosion in Femtosecond Laser Ablation</p>
+                        <p>Ablation event energy transport model &amp; supercontinuum generation methods for pump-probe scattering spectroscopy. Ejecta morphology control w/applications in micromachining, energy catalysis and nanoscale medical treatments.</p>
                     </div>
-                </div>
-            
-                <div class="project-card">
-                    <div class="image-grid">
-                        <img src="images/headband_pcb.png" alt="Headband PCB">
-                        <img src="images/overdrive_bb.jpg" alt="Circuit">
-                    </div>
-                    <div class="project-card-content">
-                        <h3>Neural Guitar Pedal</h3>
-                        <p>Wireless headband EMG for neural interface to guitar pedal effects modulation. </p>
-                            <p>Embedded STM32 signal acquisition system w/BLE comms to main pedal unit for real-time ICA & ML-based feature extraction.</p>
-                        <a href="https://github.com/liammchugh/Neuro-Devices">Learn More</a>
-                        </div>
-                </div>
-
-                <div class="project-card">
-                    <img src="images/headph.jpg" alt="Active Headphones">
-                    <div class="project-card-content">
-                        <h3>Active Headphones for Selective Source Diarization</h3>
-                        <p>Custom-built headphones with voice selectivity for focused learning.</p>
-                        <a href="projects/active-headphones.html">Learn More</a>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <img src="images/portfolio_returns.png" alt="portfolio optimizer">
-                    <div class="project-card-content">
-                        <h3>LLM-Integrated Financial Portfolio Optimization</h3>
-                        <p>Iteratively-Convergent News Processing & Price Prediction w/GPT, plugged into Risk-Constrained Portfolio Optimizer.</p>
-                        <a href="https://github.com/liammchugh/Financial_Analysis">Learn More</a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <img src="images/micro-suture.jpg" alt="MicroSurgical Suture">
-                    <div class="project-card-content">
-                        <h3>Micro-Surgical Suture for Targeted Neurovascular Hemostasis</h3>
-                        <p>Autonomously-enabled microgripping suture with integrated flow sensor for neurovascular and ophthalmic surgeries.</p>
-                        <a href="projects/micro-suture.html">Learn More</a>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <img src="images/satellite.jpg" alt="Solar-Concentrating Satellite">
-                    <div class="project-card-content">
-                        <h3>Parabolic Solar-Harvesting Satellite</h3>
-                        <p>Satellite prototype with reaction-wheel directional control for space solar and MASER alignment</p>
-                        <a href="projects/solar-satellite.html">Learn More</a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <img src="images/carbuild.jpg" alt="FrankEngineStein: Custom Mustang Build">
-                    <div class="project-card-content">
-                        <h3>FrankEngineStein: Custom Mustang Build</h3>
-                        <p>Converted a 2006 Mustang into a budget racecar.</p>
-                        <a href="projects/track-car-build.html">Learn More</a>
-                    </div>
-                </div>
-                
-            </section>
-            
-            <section id="contact">
-                <h2>Contact Me</h2>
-                <p>Email: <button onclick="copyToClipboard('liam.mchugh@columbia.edu')">liam.mchugh@columbia.edu</button></p>
-                <script>
-                    function copyToClipboard(text) {
-                        navigator.clipboard.writeText(text).then(function() {
-                            alert('Email copied to clipboard');
-                        }, function(err) {
-                            console.error('Could not copy text: ', err);
-                        });
-                    }
-                </script>
-                <p>LinkedIn: <a href="https://www.linkedin.com/in/liam-s-mchugh">linkedin.com/in/liam-s-mchugh</a></p>
-                <p>GitHub: <a href="https://github.com/liammchugh">github.com/liammchugh</a></p>
-            </section>
-
-            <section id="note">
-                <p>Note: This website is under construction from base HTML. Feel free to contact me with site recommendations.</p>
-            </section>
+                </article>
+            </div>
         </section>
-    </div>
+
+        <section class="section" id="projects">
+            <div class="section__head">
+                <h2>Engineering Projects</h2>
+                <span class="section__count">07</span>
+            </div>
+
+            <div class="card-grid">
+                <article class="card card--feature">
+                    <div class="card__media card__media--figure">
+                        <img src="images/MUSE_service.png" alt="MUSE service architecture: wearable edge device feeding a music stream processor" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">MUSE: User-Sensitive Musical Expression</h3>
+                        <p class="card__meta">Independent research, lead developer &middot; New York, NY</p>
+                        <p><strong>Activity-Sensitive Generative Music:</strong> Fusing physical activity data with local generative audio models for controllable, realtime activity-music generation.</p>
+                        <a class="card__link" href="projects/MUSE.html">Learn more</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card__media card__media--pair">
+                        <img class="is-figure" src="images/headband_pcb.png" alt="Headband EMG acquisition PCB render" loading="lazy" decoding="async">
+                        <img src="images/overdrive_bb.jpg" alt="Overdrive circuit on a breadboard" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">Neural Guitar Pedal</h3>
+                        <p>Wireless headband EMG for neural interface to guitar pedal effects modulation. Embedded STM32 signal acquisition system w/BLE comms to main pedal unit for real-time ICA &amp; ML-based feature extraction.</p>
+                        <a class="card__link" href="https://github.com/liammchugh/Neuro-Devices">Learn more</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card__media">
+                        <img src="images/headph.jpg" alt="Custom-built active headphone driver assembly" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">Active Headphones for Selective Source Diarization</h3>
+                        <p>Custom-built headphones with voice selectivity for focused learning.</p>
+                        <a class="card__link" href="projects/active-headphones.html">Learn more</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card__media card__media--figure">
+                        <img src="images/portfolio_returns.png" alt="Portfolio value over time compared with the S&P 500" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">LLM-Integrated Financial Portfolio Optimization</h3>
+                        <p>Iteratively-convergent news processing &amp; price prediction w/GPT, plugged into a risk-constrained portfolio optimizer.</p>
+                        <a class="card__link" href="https://github.com/liammchugh/Financial_Analysis">Learn more</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card__media card__media--figure">
+                        <img src="images/micro-suture.jpg" alt="Micro-surgical suture gripper simulation" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">Micro-Surgical Suture for Targeted Neurovascular Hemostasis</h3>
+                        <p>Autonomously-enabled microgripping suture with integrated flow sensor for neurovascular and ophthalmic surgeries.</p>
+                        <a class="card__link" href="projects/micro-suture.html">Learn more</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card__media">
+                        <img src="images/satellite.jpg" alt="Parabolic solar-harvesting satellite prototype" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">Parabolic Solar-Harvesting Satellite</h3>
+                        <p>Satellite prototype with reaction-wheel directional control for space solar and MASER alignment.</p>
+                        <a class="card__link" href="projects/solar-satellite.html">Learn more</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card__media">
+                        <img src="images/carbuild.jpg" alt="Mustang track car build in the garage" loading="lazy" decoding="async">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">FrankEngineStein: Custom Mustang Build</h3>
+                        <p>Converted a 2006 Mustang into a budget racecar.</p>
+                        <a class="card__link" href="projects/track-car-build.html">Learn more</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="section__head">
+                <h2>Contact</h2>
+            </div>
+
+            <div class="contact-panel">
+                <div class="contact-item">
+                    <span class="contact-item__label">Email</span>
+                    <button class="copy-button" type="button" data-copy="liam.mchugh@columbia.edu">liam.mchugh@columbia.edu</button>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-item__label">LinkedIn</span>
+                    <a href="https://www.linkedin.com/in/liam-s-mchugh">linkedin.com/in/liam-s-mchugh</a>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-item__label">GitHub</span>
+                    <a href="https://github.com/liammchugh">github.com/liammchugh</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>This website is under construction from base HTML. Feel free to contact me with site recommendations.</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.copy-button').forEach(function (button) {
+            button.addEventListener('click', function () {
+                var address = button.dataset.copy;
+                var restore = button.textContent;
+                navigator.clipboard.writeText(address).then(function () {
+                    button.textContent = 'Copied to clipboard';
+                    setTimeout(function () { button.textContent = restore; }, 1600);
+                }, function () {
+                    button.textContent = address;
+                });
+            });
+        });
+
+        var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+        var watched = navLinks
+            .map(function (link) { return document.querySelector(link.hash); })
+            .filter(Boolean);
+
+        if ('IntersectionObserver' in window && watched.length) {
+            var observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (!entry.isIntersecting) return;
+                    navLinks.forEach(function (link) {
+                        if (link.hash === '#' + entry.target.id) {
+                            link.setAttribute('aria-current', 'true');
+                        } else {
+                            link.removeAttribute('aria-current');
+                        }
+                    });
+                });
+            }, { rootMargin: '-20% 0px -70% 0px' });
+
+            watched.forEach(function (section) { observer.observe(section); });
+        }
+    </script>
 </body>
 </html>

@@ -14,6 +14,7 @@
             <nav class="site-nav" aria-label="Sections">
                 <ul>
                     <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
                     <li><a href="#leadership">Leadership</a></li>
                     <li><a href="#academia">Research</a></li>
                     <li><a href="#projects">Projects</a></li>
@@ -27,23 +28,57 @@
         <section class="hero" id="about">
             <p class="hero__eyebrow">Medical Imaging &middot; Robotic Perception &middot; Endovascular Autonomy</p>
             <h1 class="hero__title">Liam McHugh</h1>
-            <div class="hero__text">
-                <p class="hero__lede">I'm an algorithms engineer focused on medical imaging, robotic perception, and endovascular autonomy. My experience spans vascular feature extraction, anatomy-aware state estimation, physics &amp; sensors simulation, ML/RL workflows, &amp; C++/Python systems for cyber-physical medical devices.</p>
-                <p>I'm also an avid cyclist, climber &amp; hiker. Feel free to reach out with advice, ideas, or just to get outside!</p>
-            </div>
+            <div class="hero__body">
+                <div class="hero__main">
+                    <div class="hero__text">
+                        <p class="hero__lede">I'm an algorithms engineer focused on medical imaging, robotic perception, and endovascular autonomy. My experience spans vascular feature extraction, anatomy-aware state estimation, physics &amp; sensors simulation, ML/RL workflows, &amp; C++/Python systems for cyber-physical medical devices.</p>
+                        <p>I'm also an avid cyclist, climber &amp; hiker. Feel free to reach out with advice, ideas, or just to get outside!</p>
+                    </div>
 
-            <div class="hero__actions">
-                <a class="button button--primary" href="#projects">View projects</a>
-                <a class="button" href="Portfolio_Pointer_Liam_McHugh.pdf">Portfolio PDF</a>
-                <a class="button" href="https://github.com/liammchugh">GitHub</a>
-                <a class="button" href="https://www.linkedin.com/in/liam-s-mchugh">LinkedIn</a>
+                    <div class="hero__actions">
+                        <a class="button button--primary" href="#projects">View projects</a>
+                        <a class="button" href="Portfolio_Pointer_Liam_McHugh.pdf">Portfolio PDF</a>
+                        <a class="button" href="https://github.com/liammchugh">GitHub</a>
+                        <a class="button" href="https://www.linkedin.com/in/liam-s-mchugh">LinkedIn</a>
+                    </div>
+                </div>
+
+                <figure class="hero__portrait">
+                    <img src="images/liam-portrait.jpg" alt="Portrait of Liam McHugh" width="900" height="1124" decoding="async">
+                </figure>
             </div>
 
             <ul class="hero__facts">
                 <li><strong>Graduate</strong>MS Electrical Engineering, Columbia</li>
                 <li><strong>Undergraduate</strong>BS Mechanical Engineering, UC Berkeley</li>
-                <li><strong>Based in</strong>New York, NY</li>
+                <li><strong>Based in</strong>San Francisco, CA</li>
             </ul>
+        </section>
+
+        <section class="section" id="experience">
+            <div class="section__head">
+                <h2>Experience</h2>
+            </div>
+
+            <article class="role">
+                <header class="role__head">
+                    <div>
+                        <h3 class="role__org"><a href="https://mosaicintelligence.xyz/">Mosaic Intelligence Labs Inc.</a></h3>
+                        <p class="role__title">Founding Engineer / Member of Technical Staff</p>
+                    </div>
+                    <p class="role__meta">
+                        <span>Dec 2024 &ndash; Present</span>
+                        <span>San Francisco, CA</span>
+                    </p>
+                </header>
+                <ul class="role__list">
+                    <li>Building prototype algorithms for image-guided endovascular robotics, including vascular perception, physics/interaction modeling &amp; partially-observable state estimation.</li>
+                    <li>Developed probabilistic factor-graph methods for joint instrument-vessel localization &amp; mapping under deformable anatomy &amp; uncertain sensor/robot observations.</li>
+                    <li>Prototyped RL/behavior-cloning workflows for vascular navigation using simulated anatomy, expert trajectories, &amp; safety-oriented evaluation metrics.</li>
+                    <li>Built Python/C++/ROS2 tooling for experiment orchestration, benchtop system integration, &amp; medical data pipelines.</li>
+                    <li>Translated clinician feedback from OR walkthroughs &amp; physician interviews into UI/UX prototypes, workflow requirements, &amp; product/engineering direction.</li>
+                </ul>
+            </article>
         </section>
 
         <section class="section" id="leadership">

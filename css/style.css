@@ -725,6 +725,15 @@ img {
     border-radius: 8px;
 }
 
+.image-feature {
+    display: block;
+    width: 100%;
+    max-width: 720px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
 .tall-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
